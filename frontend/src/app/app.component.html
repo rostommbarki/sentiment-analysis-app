@@ -1,0 +1,65 @@
+<div class="app-container">
+  <!-- Toolbar -->
+  <mat-toolbar color="primary" class="app-toolbar">
+    <mat-icon class="app-icon">show_chart</mat-icon>
+    <span class="app-title">{{ title }}</span>
+    <span class="spacer"></span>
+    <button mat-icon-button>
+      <mat-icon>notifications</mat-icon>
+    </button>
+    <button mat-icon-button>
+      <mat-icon>settings</mat-icon>
+    </button>
+  </mat-toolbar>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Header Section -->
+    <div class="header-section">
+      <h1>
+        <mat-icon>analytics</mat-icon>
+        Analyse des Sentiments du Marché Financier
+      </h1>
+      <p class="subtitle">
+        Analyse automatisée par IA (FinBERT) des actualités financières pour identifier les tendances émergentes
+      </p>
+    </div>
+
+    <!-- Summary and Chart Row -->
+    <div class="row">
+      <div class="col-md-8">
+        <app-market-summary></app-market-summary>
+      </div>
+      <div class="col-md-4">
+        <app-sentiment-chart></app-sentiment-chart>
+      </div>
+    </div>
+
+    <!-- Trends Section -->
+    <div class="row">
+      <div class="col-12">
+        <app-trends></app-trends>
+      </div>
+    </div>
+
+    <!-- News Sentiment Section -->
+    <div class="row">
+      <div class="col-12">
+        <app-news-sentiment></app-news-sentiment>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-content">
+      <p>
+        <mat-icon>copyright</mat-icon>
+        2025 Market Sentiment Analyzer - Powered by FinBERT AI
+      </p>
+      <p class="disclaimer">
+        Les analyses sont générées automatiquement par IA à des fins éducatives uniquement.
+      </p>
+    </div>
+  </footer>
+</div>
